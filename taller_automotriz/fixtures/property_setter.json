@@ -1,0 +1,26 @@
+[
+	{
+		"doctype": "Property Setter",
+		"doc_type": "Orden Taller",
+		"field_name": "monto_total",
+		"property": "permlevel",
+		"value": "1",
+		"property_type": "Int"
+	},
+	{
+		"doctype": "Property Setter",
+		"doc_type": "Orden Taller",
+		"field_name": "saldo_pendiente",
+		"property": "permlevel",
+		"value": "1",
+		"property_type": "Int"
+	},
+	{
+		"doctype": "Property Setter",
+		"doc_type": "Orden Taller",
+		"field_name": "factura_asociada",
+		"property": "permlevel",
+		"value": "1",
+		"property_type": "Int"
+	}
+]

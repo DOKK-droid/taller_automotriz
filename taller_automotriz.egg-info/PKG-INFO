@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: taller_automotriz
+Version: 0.0.1
+Summary: App para gestión de taller automotriz
+Author: Taller Automotriz
+Author-email: lemos <mjcl1995@gmail.com>
+Requires-Python: >=3.14
+Requires-Dist: frappe>=16.0.0
+Requires-Dist: pypika @ git+https://github.com/frappe/pypika@2c50e6142b2d61d2d243e466fdd5dc03b3d918f2
+Requires-Dist: gunicorn @ git+https://github.com/frappe/gunicorn@bb554053bb87218120d76ab6676af7015680e8b6
+Dynamic: author

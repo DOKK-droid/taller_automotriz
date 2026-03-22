@@ -1,0 +1,13 @@
+{
+  "doctype": "DocType",
+  "name": "Programa Mantenimiento Vehiculo",
+  "module": "Taller Automotriz",
+  "custom": true,
+  "fields": [
+    {"fieldname":"vehiculo","label":"Vehículo","fieldtype":"Link","options":"Vehículo","reqd":1},
+    {"fieldname":"proximo_km","label":"Próximo KM","fieldtype":"Int"},
+    {"fieldname":"proximo_mes","label":"Próximo Mes","fieldtype":"Date"},
+    {"fieldname":"prioridad","label":"Prioridad","fieldtype":"Select","options":"Baja\nMedia\nAlta"}
+  ],
+  "permissions": [{"role":"System Manager","read":1,"write":1,"create":1}]
+}

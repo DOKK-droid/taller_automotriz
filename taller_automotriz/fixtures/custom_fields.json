@@ -1,0 +1,111 @@
+[
+	{
+		"doctype": "Custom Field",
+		"dt": "Customer",
+		"fieldname": "es_flota",
+		"label": "Es Flota",
+		"fieldtype": "Check"
+	},
+	{
+		"doctype": "Custom Field",
+		"dt": "Customer",
+		"fieldname": "cantidad_vehiculos_activos",
+		"label": "Cantidad Vehículos Activos",
+		"fieldtype": "Int"
+	},
+	{
+		"doctype": "Custom Field",
+		"dt": "Customer",
+		"fieldname": "proximo_servicio",
+		"label": "Próximo Servicio",
+		"fieldtype": "Date"
+	},
+	{
+		"doctype": "Custom Field",
+		"dt": "Customer",
+		"fieldname": "vehiculos_asociados",
+		"label": "Vehículos Asociados",
+		"fieldtype": "Table",
+		"options": "Vehículos Asociados"
+	},
+	{
+		"doctype": "Custom Field",
+		"dt": "Item",
+		"fieldname": "codigo_oe",
+		"label": "Código OE",
+		"fieldtype": "Data"
+	},
+	{
+		"doctype": "Custom Field",
+		"dt": "Item",
+		"fieldname": "vehiculo_compatible_marca",
+		"label": "Vehículo Compatible - Marca",
+		"fieldtype": "Link",
+		"options": "Marca Vehiculo"
+	},
+	{
+		"doctype": "Custom Field",
+		"dt": "Item",
+		"fieldname": "vehiculo_compatible_modelo",
+		"label": "Vehículo Compatible - Modelo",
+		"fieldtype": "Link",
+		"options": "Modelo Vehiculo"
+	},
+	{
+		"doctype": "Custom Field",
+		"dt": "Item",
+		"fieldname": "tipo_servicio_taller",
+		"label": "Tipo Servicio Taller",
+		"fieldtype": "Link",
+		"options": "Tipo Servicio Taller"
+	},
+	{
+		"doctype": "Custom Field",
+		"dt": "Item",
+		"fieldname": "tiempo_instalacion_estimado",
+		"label": "Tiempo Instalación Estimado (hrs)",
+		"fieldtype": "Float"
+	},
+	{
+		"doctype": "Custom Field",
+		"dt": "Item",
+		"fieldname": "api_spec",
+		"label": "API Spec",
+		"fieldtype": "Data"
+	},
+	{
+		"doctype": "Custom Field",
+		"dt": "Item",
+		"fieldname": "acea_spec",
+		"label": "ACEA Spec",
+		"fieldtype": "Data"
+	},
+	{
+		"doctype": "Custom Field",
+		"dt": "Item",
+		"fieldname": "vehiculo_compatible_anyo_desde",
+		"label": "Vehículo Compatible - Año Desde",
+		"fieldtype": "Int"
+	},
+	{
+		"doctype": "Custom Field",
+		"dt": "Item",
+		"fieldname": "vehiculo_compatible_anyo_hasta",
+		"label": "Vehículo Compatible - Año Hasta",
+		"fieldtype": "Int"
+	},
+	{
+		"doctype": "Custom Field",
+		"dt": "Item",
+		"fieldname": "vehiculo_compatible_version",
+		"label": "Vehículo Compatible - Versión",
+		"fieldtype": "Data"
+	},
+	{
+		"doctype": "Custom Field",
+		"dt": "Item",
+		"fieldname": "es_repuesto",
+		"label": "Es Repuesto",
+		"fieldtype": "Check"
+	}
+]

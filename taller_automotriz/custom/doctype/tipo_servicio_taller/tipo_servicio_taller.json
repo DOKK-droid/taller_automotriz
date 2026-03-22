@@ -1,0 +1,12 @@
+{
+  "doctype": "DocType",
+  "name": "Tipo Servicio Taller",
+  "module": "Taller Automotriz",
+  "custom": true,
+  "is_tree": true,
+  "fields": [
+    {"fieldname":"nombre","label":"Nombre","fieldtype":"Data","reqd":1},
+    {"fieldname":"descripcion","label":"Descripción","fieldtype":"Small Text"}
+  ],
+  "permissions": [{"role":"System Manager","read":1,"write":1,"create":1}]
+}

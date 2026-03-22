@@ -1,0 +1,28 @@
+{
+  "doctype": "DocType",
+  "name": "Marca Vehiculo",
+  "module": "Taller Automotriz",
+  "custom": true,
+  "fields": [
+    {
+      "fieldname": "nombre",
+      "label": "Nombre",
+      "fieldtype": "Data",
+      "reqd": 1
+    },
+    {
+      "fieldname": "activo",
+      "label": "Activo",
+      "fieldtype": "Check",
+      "default": 1
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1
+    }
+  ]
+}

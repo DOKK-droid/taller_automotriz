@@ -1,0 +1,16 @@
+{
+  "doctype": "DocType",
+  "name": "Diagnosticos Orden",
+  "module": "Taller Automotriz",
+  "custom": true,
+  "istable": true,
+  "fields": [
+    {"fieldname":"tecnico","label":"Técnico","fieldtype":"Link","options":"Employee"},
+    {"fieldname":"fecha_hora","label":"Fecha/Hora","fieldtype":"Datetime"},
+    {"fieldname":"tipo_diagnostico","label":"Tipo Diagnóstico","fieldtype":"Select","options":"Visual\nPrueba en banco\nPrueba carretera\nScanner"},
+    {"fieldname":"prueba_ejecutada","label":"Prueba Ejecutada","fieldtype":"Select","options":"Escaneo Computarizado\nPrueba de Compresión\nPrueba en banco\nPrueba carretera\nVerificación de Emisiones\nInspección Visual Completa"},
+    {"fieldname":"hallazgos","label":"Hallazgos","fieldtype":"Text"},
+    {"fieldname":"tipo_reparacion","label":"Tipo Reparación","fieldtype":"Link","options":"Tipo Servicio Taller"},
+    {"fieldname":"fotos","label":"Fotos Diagnóstico","fieldtype":"Table","options":"Fotos Diagnóstico"}
+  ]
+}

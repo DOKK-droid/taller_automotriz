@@ -1,0 +1,11 @@
+{
+  "doctype": "DocType",
+  "name": "Especializacion Tecnico",
+  "module": "Taller Automotriz",
+  "custom": true,
+  "fields": [
+    {"fieldname":"titulo","label":"Título","fieldtype":"Data","reqd":1},
+    {"fieldname":"descripcion","label":"Descripción","fieldtype":"Small Text"}
+  ],
+  "permissions": [{"role":"System Manager","read":1,"write":1,"create":1}]
+}

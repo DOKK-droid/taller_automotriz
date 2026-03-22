@@ -1,0 +1,35 @@
+{% extends "templates/web.html" %}
+
+{% block page_content %}
+<h3>{{ _("Gestion de Vehiculos") }}</h3>
+
+{% if not customer %}
+<div class="alert alert-warning">{{ _("No hay cliente vinculado al usuario") }}</div>
+{% endif %}
+
+<div class="table-responsive">
+  <table class="table table-bordered">
+    <thead>
+      <tr>
+        <th>{{ _("Patente") }}</th>
+        <th>{{ _("Marca") }}</th>
+        <th>{{ _("Modelo") }}</th>
+        <th>{{ _("Ano") }}</th>
+        <th>{{ _("Estado") }}</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for v in vehiculos %}
+      <tr>
+        <td>{{ v.patente }}</td>
+        <td>{{ v.marca }}</td>
+        <td>{{ v.modelo }}</td>
+        <td>{{ v.anio }}</td>
+        <td>{{ v.estado }}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% endblock %}
+

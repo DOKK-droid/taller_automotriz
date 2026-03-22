@@ -1,0 +1,13 @@
+{
+  "doctype": "DocType",
+  "name": "Configuracion Taller",
+  "module": "Taller Automotriz",
+  "custom": true,
+  "issingle": true,
+  "fields": [
+    {"fieldname":"nombre_taller","label":"Nombre Taller","fieldtype":"Data"},
+    {"fieldname":"telefono","label":"Teléfono","fieldtype":"Data"},
+    {"fieldname":"email","label":"Email","fieldtype":"Data"}
+  ],
+  "permissions": [{"role":"System Manager","read":1,"write":1}]
+}

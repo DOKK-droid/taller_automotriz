@@ -1,0 +1,16 @@
+{
+  "doctype": "DocType",
+  "name": "Repuestos Orden",
+  "module": "Taller Automotriz",
+  "custom": true,
+  "istable": true,
+  "fields": [
+    {"fieldname":"repuesto","label":"Repuesto","fieldtype":"Link","options":"Item","reqd":1},
+    {"fieldname":"cantidad","label":"Cantidad","fieldtype":"Float","default":1},
+    {"fieldname":"precio","label":"Precio Unitario","fieldtype":"Currency","default":0},
+    {"fieldname":"origen_repuesto","label":"Origen Repuesto","fieldtype":"Select","options":"Taller Provee\nCliente Trae\nComprar Proveedor","default":"Taller Provee"},
+    {"fieldname":"proveedor_sugerido","label":"Proveedor Sugerido","fieldtype":"Link","options":"Supplier"},
+    {"fieldname":"estado_repuesto","label":"Estado Repuesto","fieldtype":"Select","options":"Pendiente\nPedido\nRecibido\nDisponible\nEn uso","default":"Pendiente"},
+    {"fieldname":"codigo_seguimiento","label":"Código Seguimiento","fieldtype":"Data"}
+  ]
+}

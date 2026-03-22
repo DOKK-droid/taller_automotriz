@@ -1,0 +1,34 @@
+{
+  "doctype": "DocType",
+  "name": "Vehículo",
+  "module": "Taller Automotriz",
+  "custom": true,
+  "fields": [
+    {"fieldname": "patente","label": "Patente","fieldtype": "Data","reqd": 1},
+    {"fieldname": "vin_chasis","label": "VIN / Chasis","fieldtype": "Data"},
+    {"fieldname": "marca","label": "Marca","fieldtype": "Link","options": "Marca Vehiculo"},
+    {"fieldname": "modelo","label": "Modelo","fieldtype": "Link","options": "Modelo Vehiculo"},
+    {"fieldname": "version","label": "Versión","fieldtype": "Data"},
+    {"fieldname": "anio","label": "Año","fieldtype": "Int"},
+    {"fieldname": "kilometraje","label": "Kilometraje","fieldtype": "Int","default": 0}
+  ],
+
+  "links": [],
+  "child_tables": [],
+  "actions": [],
+  "fields_map": {},
+  "fields_extra": [
+    {"fieldname":"combustible","label":"Combustible","fieldtype":"Select","options":"Nafta\nDiesel\nEléctrico\nHíbrido\nGNC\nOtros"},
+    {"fieldname":"transmision","label":"Transmisión","fieldtype":"Select","options":"Manual\nAutomática\nCVT\nSemi-automática"},
+    {"fieldname":"cilindrada","label":"Cilindrada","fieldtype":"Float"},
+    {"fieldname":"potencia","label":"Potencia (HP)","fieldtype":"Float"},
+    {"fieldname":"tipo_motor","label":"Tipo Motor","fieldtype":"Select","options":"4 cilindros\n6 cilindros\n8 cilindros\nRotativo\nEléctrico"},
+    {"fieldname":"traccion","label":"Tracción","fieldtype":"Select","options":"Delantera\nTrasera\n4x4\nAWD"},
+    {"fieldname":"capacidad_tanque","label":"Capacidad Tanque (L)","fieldtype":"Float"},
+    {"fieldname":"tipo_frenos","label":"Tipo de Frenos","fieldtype":"Select","options":"Disco\nTambor\nDisco-Delantero-Tambor-Trasero\nABS\nOtros"},
+    {"fieldname":"datos_tecnicos_extras","label":"Datos Técnicos Extra","fieldtype":"Table","options":"Datos Tecnicos Extra"}
+  ],
+  "permissions": [
+    {"role": "System Manager","read":1,"write":1,"create":1}
+  ]
+}

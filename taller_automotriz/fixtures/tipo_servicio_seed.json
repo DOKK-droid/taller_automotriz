@@ -1,0 +1,18 @@
+[
+  {
+    "doctype": "Tipo Servicio Taller",
+    "name": "DIAGNÓSTICOS Y VERIFICACIONES",
+    "parentfield": "",
+    "parent": "",
+    "is_root": 1,
+    "descripcion": "Servicios de diagnóstico y verificación"
+  },
+  {
+    "doctype": "Tipo Servicio Taller",
+    "name": "MANTENIMIENTO PREVENTIVO",
+    "parentfield": "",
+    "parent": "",
+    "is_root": 1,
+    "descripcion": "Servicios de mantenimiento preventivo"
+  }
+]

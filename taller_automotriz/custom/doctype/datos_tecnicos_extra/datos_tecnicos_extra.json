@@ -1,0 +1,11 @@
+{
+  "doctype": "DocType",
+  "name": "Datos Tecnicos Extra",
+  "module": "Taller Automotriz",
+  "custom": true,
+  "istable": true,
+  "fields": [
+    {"fieldname":"clave","label":"Clave","fieldtype":"Data"},
+    {"fieldname":"valor","label":"Valor","fieldtype":"Data"}
+  ]
+}

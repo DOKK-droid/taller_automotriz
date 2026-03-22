@@ -1,0 +1,19 @@
+{
+  "doctype": "DocType",
+  "name": "Orden Taller",
+  "module": "Taller Automotriz",
+  "custom": true,
+  "fields": [
+    {"fieldname":"vehiculo","label":"Vehículo","fieldtype":"Link","options":"Vehículo","reqd":1},
+    {"fieldname":"cliente","label":"Cliente","fieldtype":"Link","options":"Customer"},
+    {"fieldname":"estado","label":"Estado","fieldtype":"Select","options":"Presupuestando\nConfirmada\nEn Proceso\nEspera Repuestos\nCompletada\nEntregada\nFacturada\nCancelada","default":"Presupuestando"},
+    {"fieldname":"servicios_recomendados","label":"Servicios Recomendados","fieldtype":"Table","options":"Servicios Recomendados"},
+    {"fieldname":"repuestos","label":"Repuestos","fieldtype":"Table","options":"Repuestos Orden"},
+    {"fieldname":"diagnosticos","label":"Diagnósticos","fieldtype":"Table","options":"Diagnosticos Orden"},
+    {"fieldname":"tipo_reparacion","label":"Tipo Reparación","fieldtype":"Link","options":"Tipo Servicio Taller"},
+    {"fieldname":"cotizacion","label":"Cotización","fieldtype":"Link","options":"Quotation"},
+    {"fieldname":"subtotal","label":"Subtotal","fieldtype":"Currency","default":0},
+    {"fieldname":"total","label":"Total","fieldtype":"Currency","default":0}
+  ],
+  "permissions": [{"role":"System Manager","read":1,"write":1,"create":1}]
+}

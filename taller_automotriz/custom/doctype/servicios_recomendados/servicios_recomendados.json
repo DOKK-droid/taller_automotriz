@@ -1,0 +1,15 @@
+{
+  "doctype": "DocType",
+  "name": "Servicios Recomendados",
+  "module": "Taller Automotriz",
+  "custom": true,
+  "istable": true,
+  "fields": [
+    {"fieldname":"servicio","label":"Servicio","fieldtype":"Link","options":"Item","reqd":1},
+    {"fieldname":"recomendado_por","label":"Recomendado Por","fieldtype":"Link","options":"Employee"},
+    {"fieldname":"motivo_recomendacion","label":"Motivo","fieldtype":"Small Text"},
+    {"fieldname":"prioridad","label":"Prioridad","fieldtype":"Select","options":"Puede hacerse\nDebe hacerse\nUrgente"},
+    {"fieldname":"aceptado_cliente","label":"Aceptado Cliente","fieldtype":"Check","default":0},
+    {"fieldname":"precio_estimado","label":"Precio Estimado","fieldtype":"Currency","default":0}
+  ]
+}

@@ -1,0 +1,3 @@
+include requirements.txt
+recursive-include taller_automotriz *.json *.js *.css *.html *.md *.svg *.txt *.py
+
