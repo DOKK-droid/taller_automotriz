@@ -1,18 +1,22 @@
 [
   {
     "doctype": "Role",
-    "role_name": "MECÁNICO_TALLER"
+    "role_name": "MECÁNICO_TALLER",
+    "name":"mecanico_taller"
   },
   {
     "doctype": "Role",
-    "role_name": "RECEPCIONISTA_TALLER"
+    "role_name": "RECEPCIONISTA_TALLER",
+    "name":"receptionista_taller"
   },
   {
     "doctype": "Role",
-    "role_name": "ADMINISTRATIVO_TALLER"
+    "role_name": "ADMINISTRATIVO_TALLER",
+    "name":"administrativo_taller"
   },
   {
     "doctype": "Role",
-    "role_name": "CLIENTE_WEB"
+    "role_name": "CLIENTE_WEB",
+    "name":"cliente_web"
   }
 ]

@@ -1,5 +1,5 @@
 // Minimal Desk helpers for Taller Automotriz
-frappe.ready(function() {
+$(function() {
     // Add a quick link in the navbar when Desk loads (non-intrusive)
     try {
         if (frappe && frappe.pages) {

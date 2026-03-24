@@ -1,2 +1,3 @@
 # Patches applied by this app (idempotent)
-patches/v1_0/add_custom_fields_customer_item.py
+# patches/v1_0/add_custom_fields_customer_item.py
+taller_automotriz.patches.v1_0.import_tipo_servicio_tree:execute

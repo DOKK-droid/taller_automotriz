@@ -4,6 +4,7 @@
 		"dt": "Customer",
 		"fieldname": "es_flota",
 		"label": "Es Flota",
+		"name": "Customer-es_flota",
 		"fieldtype": "Check"
 	},
 	{
@@ -11,35 +12,40 @@
 		"dt": "Customer",
 		"fieldname": "cantidad_vehiculos_activos",
 		"label": "Cantidad Vehículos Activos",
+		"name": "Customer-cantidad_vehiculos_activos",
 		"fieldtype": "Int"
 	},
 	{
 		"doctype": "Custom Field",
 		"dt": "Customer",
 		"fieldname": "proximo_servicio",
-		"label": "Próximo Servicio",
+		"label": "Proximo Servicio",
+		"name": "Customer-proximo_servicio",
 		"fieldtype": "Date"
 	},
 	{
 		"doctype": "Custom Field",
 		"dt": "Customer",
 		"fieldname": "vehiculos_asociados",
-		"label": "Vehículos Asociados",
+		"label": "Vehiculos Asociados",
+		"name": "Customer-vehiculos_asociados",
 		"fieldtype": "Table",
-		"options": "Vehículos Asociados"
+		"options": "Vehiculos Asociados"
 	},
 	{
 		"doctype": "Custom Field",
 		"dt": "Item",
 		"fieldname": "codigo_oe",
 		"label": "Código OE",
+		"name": "Item-codigo_oe",
 		"fieldtype": "Data"
 	},
 	{
 		"doctype": "Custom Field",
 		"dt": "Item",
 		"fieldname": "vehiculo_compatible_marca",
-		"label": "Vehículo Compatible - Marca",
+		"label": "Vehiculo Compatible - Marca",
+		"name": "Item-vehiculo_compatible_marca",
 		"fieldtype": "Link",
 		"options": "Marca Vehiculo"
 	},
@@ -47,7 +53,8 @@
 		"doctype": "Custom Field",
 		"dt": "Item",
 		"fieldname": "vehiculo_compatible_modelo",
-		"label": "Vehículo Compatible - Modelo",
+		"label": "Vehiculo Compatible - Modelo",
+		"name": "Item-vehiculo_compatible_modelo",
 		"fieldtype": "Link",
 		"options": "Modelo Vehiculo"
 	},
@@ -56,6 +63,7 @@
 		"dt": "Item",
 		"fieldname": "tipo_servicio_taller",
 		"label": "Tipo Servicio Taller",
+		"name": "Item-tipo_servicio_taller",
 		"fieldtype": "Link",
 		"options": "Tipo Servicio Taller"
 	},
@@ -64,6 +72,7 @@
 		"dt": "Item",
 		"fieldname": "tiempo_instalacion_estimado",
 		"label": "Tiempo Instalación Estimado (hrs)",
+		"name": "Item-tiempo_instalacion_estimado",
 		"fieldtype": "Float"
 	},
 	{
@@ -71,6 +80,7 @@
 		"dt": "Item",
 		"fieldname": "api_spec",
 		"label": "API Spec",
+		"name": "Item-api_spec",
 		"fieldtype": "Data"
 	},
 	{
@@ -78,27 +88,31 @@
 		"dt": "Item",
 		"fieldname": "acea_spec",
 		"label": "ACEA Spec",
+		"name": "Item-acea_spec",
 		"fieldtype": "Data"
 	},
 	{
 		"doctype": "Custom Field",
 		"dt": "Item",
 		"fieldname": "vehiculo_compatible_anyo_desde",
-		"label": "Vehículo Compatible - Año Desde",
+		"label": "Vehiculo Compatible - Año Desde",
+		"name": "Item-vehiculo_compatible_anyo_desde",
 		"fieldtype": "Int"
 	},
 	{
 		"doctype": "Custom Field",
 		"dt": "Item",
 		"fieldname": "vehiculo_compatible_anyo_hasta",
-		"label": "Vehículo Compatible - Año Hasta",
+		"label": "Vehiculo Compatible - Año Hasta",
+		"name": "Item-vehiculo_compatible_anyo_hasta",
 		"fieldtype": "Int"
 	},
 	{
 		"doctype": "Custom Field",
 		"dt": "Item",
 		"fieldname": "vehiculo_compatible_version",
-		"label": "Vehículo Compatible - Versión",
+		"label": "Vehiculo Compatible - Versión",
+		"name": "Item-vehiculo_compatible_version",
 		"fieldtype": "Data"
 	},
 	{
@@ -106,6 +120,7 @@
 		"dt": "Item",
 		"fieldname": "es_repuesto",
 		"label": "Es Repuesto",
+		"name": "Item-es_repuesto",
 		"fieldtype": "Check"
 	}
 ]

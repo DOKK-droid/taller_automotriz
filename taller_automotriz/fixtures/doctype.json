@@ -1,0 +1,659 @@
+[
+  {
+    "doctype": "DocType",
+    "name": "Tipo Servicio Taller",
+    "module": "Taller Automotriz",
+    "custom": true,
+    "is_tree": true,
+    "title_field": "nombre",
+    "fields": [
+      {
+        "fieldname": "nombre",
+        "label": "Nombre",
+        "fieldtype": "Data",
+        "reqd": 1
+      },
+      {
+        "fieldname": "descripcion",
+        "label": "Descripci\u00f3n",
+        "fieldtype": "Small Text"
+      }
+    ],
+    "permissions": [
+      {
+        "role": "System Manager",
+        "read": 1,
+        "write": 1,
+        "create": 1
+      }
+    ],
+    "route": "tipo-servicio-taller"
+  },
+  {
+    "doctype": "DocType",
+    "name": "Configuracion Taller",
+    "module": "Taller Automotriz",
+    "custom": true,
+    "fields": [
+      {
+        "fieldname": "nombre_taller",
+        "label": "Nombre del Taller",
+        "fieldtype": "Data"
+      },
+      {
+        "fieldname": "direccion",
+        "label": "Direcci\u00f3n",
+        "fieldtype": "Small Text"
+      },
+      {
+        "fieldname": "telefono",
+        "label": "Tel\u00e9fono",
+        "fieldtype": "Data"
+      },
+      {
+        "fieldname": "email",
+        "label": "Email",
+        "fieldtype": "Data"
+      },
+      {
+        "fieldname": "logo",
+        "label": "Logo",
+        "fieldtype": "Attach Image"
+      }
+    ],
+    "permissions": [
+      {
+        "role": "System Manager",
+        "read": 1,
+        "write": 1,
+        "create": 1,
+        "delete": 1
+      }
+    ],
+    "route": "configuracion-taller"
+  },
+  {
+    "doctype": "DocType",
+    "name": "Datos Tecnicos Extra",
+    "module": "Taller Automotriz",
+    "custom": true,
+    "fields": [
+      {
+        "fieldname": "vehiculo",
+        "label": "Veh\u00edculo",
+        "fieldtype": "Link",
+        "options": "Vehiculo",
+        "reqd": 1
+      },
+      {
+        "fieldname": "kilometraje",
+        "label": "Kilometraje",
+        "fieldtype": "Int"
+      },
+      {
+        "fieldname": "color",
+        "label": "Color",
+        "fieldtype": "Data"
+      },
+      {
+        "fieldname": "numero_chasis",
+        "label": "N\u00famero de Chasis",
+        "fieldtype": "Data"
+      },
+      {
+        "fieldname": "numero_motor",
+        "label": "N\u00famero de Motor",
+        "fieldtype": "Data"
+      },
+      {
+        "fieldname": "tipo_combustible",
+        "label": "Tipo de Combustible",
+        "fieldtype": "Select",
+        "options": "Gasolina\nDi\u00e9sel\nEl\u00e9ctrico\nH\u00edbrido"
+      },
+      {
+        "fieldname": "transmision",
+        "label": "Transmisi\u00f3n",
+        "fieldtype": "Select",
+        "options": "Manual\nAutom\u00e1tica\nCVT"
+      },
+      {
+        "fieldname": "tipo_vehiculo",
+        "label": "Tipo de Veh\u00edculo",
+        "fieldtype": "Select",
+        "options": "Autom\u00f3vil\nCamioneta\nCami\u00f3n\nMotocicleta\nBus"
+      }
+    ],
+    "permissions": [
+      {
+        "role": "System Manager",
+        "read": 1,
+        "write": 1,
+        "create": 1,
+        "delete": 1
+      }
+    ],
+    "route": "datos-tecnicos-extra"
+  },
+  {
+    "doctype": "DocType",
+    "name": "Diagnosticos Orden",
+    "module": "Taller Automotriz",
+    "custom": true,
+    "fields": [
+      {
+        "fieldname": "orden_taller",
+        "label": "Orden de Taller",
+        "fieldtype": "Link",
+        "options": "Orden Taller",
+        "reqd": 1
+      },
+      {
+        "fieldname": "diagnostico",
+        "label": "Diagn\u00f3stico",
+        "fieldtype": "Text"
+      },
+      {
+        "fieldname": "tecnico",
+        "label": "T\u00e9cnico",
+        "fieldtype": "Link",
+        "options": "Empleado"
+      },
+      {
+        "fieldname": "fecha",
+        "label": "Fecha",
+        "fieldtype": "Date",
+        "reqd": 1
+      }
+    ],
+    "permissions": [
+      {
+        "role": "System Manager",
+        "read": 1,
+        "write": 1,
+        "create": 1,
+        "delete": 1
+      }
+    ],
+    "route": "diagnosticos-orden"
+  },
+  {
+    "doctype": "DocType",
+    "name": "Especializacion Tecnico",
+    "module": "Taller Automotriz",
+    "custom": true,
+    "fields": [
+      {
+        "fieldname": "tecnico",
+        "label": "T\u00e9cnico",
+        "fieldtype": "Link",
+        "options": "Empleado",
+        "reqd": 1
+      },
+      {
+        "fieldname": "especialidad",
+        "label": "Especialidad",
+        "fieldtype": "Select",
+        "options": "Motor\nFrenos\nElectricidad\nGomer\u00eda\nDiagn\u00f3stico\nTransmisi\u00f3n\nSuspensi\u00f3n\nDirecci\u00f3n\nInyecci\u00f3n\nClimatizaci\u00f3n"
+      }
+    ],
+    "permissions": [
+      {
+        "role": "System Manager",
+        "read": 1,
+        "write": 1,
+        "create": 1,
+        "delete": 1
+      }
+    ],
+    "route": "especializacion-tecnico"
+  },
+  {
+    "doctype": "DocType",
+    "name": "Fotos Diagnostico",
+    "module": "Taller Automotriz",
+    "custom": true,
+    "fields": [
+      {
+        "fieldname": "orden_taller",
+        "label": "Orden de Taller",
+        "fieldtype": "Link",
+        "options": "Orden Taller",
+        "reqd": 1
+      },
+      {
+        "fieldname": "diagnostico",
+        "label": "Diagn\u00f3stico",
+        "fieldtype": "Text"
+      },
+      {
+        "fieldname": "foto",
+        "label": "Foto",
+        "fieldtype": "Attach Image"
+      },
+      {
+        "fieldname": "descripcion",
+        "label": "Descripci\u00f3n",
+        "fieldtype": "Small Text"
+      },
+      {
+        "fieldname": "fecha",
+        "label": "Fecha",
+        "fieldtype": "Datetime",
+        "reqd": 1
+      }
+    ],
+    "permissions": [
+      {
+        "role": "System Manager",
+        "read": 1,
+        "write": 1,
+        "create": 1,
+        "delete": 1
+      }
+    ],
+    "route": "fotos-diagnostico"
+  },
+  {
+    "doctype": "DocType",
+    "name": "Marca Vehiculo",
+    "module": "Taller Automotriz",
+    "custom": true,
+    "fields": [
+      {
+        "fieldname": "nombre",
+        "label": "Nombre",
+        "fieldtype": "Data",
+        "reqd": 1,
+        "unique": 1
+      }
+    ],
+    "permissions": [
+      {
+        "role": "System Manager",
+        "read": 1,
+        "write": 1,
+        "create": 1,
+        "delete": 1
+      }
+    ],
+    "route": "marca-vehiculo"
+  },
+  {
+    "doctype": "DocType",
+    "name": "Modelo Vehiculo",
+    "module": "Taller Automotriz",
+    "custom": true,
+    "fields": [
+      {
+        "fieldname": "nombre",
+        "label": "Nombre",
+        "fieldtype": "Data",
+        "reqd": 1
+      },
+      {
+        "fieldname": "marca",
+        "label": "Marca",
+        "fieldtype": "Link",
+        "options": "Marca Vehiculo",
+        "reqd": 1
+      }
+    ],
+    "permissions": [
+      {
+        "role": "System Manager",
+        "read": 1,
+        "write": 1,
+        "create": 1,
+        "delete": 1
+      }
+    ],
+    "route": "modelo-vehiculo"
+  },
+  {
+    "doctype": "DocType",
+    "name": "Orden Taller",
+    "module": "Taller Automotriz",
+    "custom": true,
+    "fields": [
+      {
+        "fieldname": "fecha_ingreso",
+        "label": "Fecha de Ingreso",
+        "fieldtype": "Datetime",
+        "reqd": 1
+      },
+      {
+        "fieldname": "fecha_entrega",
+        "label": "Fecha de Entrega",
+        "fieldtype": "Datetime"
+      },
+      {
+        "fieldname": "cliente",
+        "label": "Cliente",
+        "fieldtype": "Link",
+        "options": "Customer",
+        "reqd": 1
+      },
+      {
+        "fieldname": "vehiculo",
+        "label": "Veh\u00edculo",
+        "fieldtype": "Link",
+        "options": "Vehiculo",
+        "reqd": 1
+      },
+      {
+        "fieldname": "kilometraje_entrada",
+        "label": "Kilometraje de Entrada",
+        "fieldtype": "Int"
+      },
+      {
+        "fieldname": "kilometraje_salida",
+        "label": "Kilometraje de Salida",
+        "fieldtype": "Int"
+      },
+      {
+        "fieldname": "estado",
+        "label": "Estado",
+        "fieldtype": "Select",
+        "options": "Borrador\nEn Proceso\nEsperando Repuestos\nFinalizado\nEntregado",
+        "default": "Borrador"
+      },
+      {
+        "fieldname": "total_repuestos",
+        "label": "Total Repuestos",
+        "fieldtype": "Currency"
+      },
+      {
+        "fieldname": "total_servicios",
+        "label": "Total Servicios",
+        "fieldtype": "Currency"
+      },
+      {
+        "fieldname": "total_orden",
+        "label": "Total Orden",
+        "fieldtype": "Currency"
+      }
+    ],
+    "permissions": [
+      {
+        "role": "System Manager",
+        "read": 1,
+        "write": 1,
+        "create": 1,
+        "delete": 1
+      }
+    ],
+    "route": "orden-taller"
+  },
+  {
+    "doctype": "DocType",
+    "name": "Programa Mantenimiento Vehiculo",
+    "module": "Taller Automotriz",
+    "custom": true,
+    "fields": [
+      {
+        "fieldname": "vehiculo",
+        "label": "Veh\u00edculo",
+        "fieldtype": "Link",
+        "options": "Vehiculo",
+        "reqd": 1
+      },
+      {
+        "fieldname": "descripcion",
+        "label": "Descripci\u00f3n",
+        "fieldtype": "Small Text"
+      },
+      {
+        "fieldname": "intervalo_kilometros",
+        "label": "Intervalo (Kil\u00f3metros)",
+        "fieldtype": "Int"
+      },
+      {
+        "fieldname": "intervalo_meses",
+        "label": "Intervalo (Meses)",
+        "fieldtype": "Int"
+      },
+      {
+        "fieldname": "activo",
+        "label": "Activo",
+        "fieldtype": "Check",
+        "default": 1
+      }
+    ],
+    "permissions": [
+      {
+        "role": "System Manager",
+        "read": 1,
+        "write": 1,
+        "create": 1,
+        "delete": 1
+      }
+    ],
+    "route": "programa-mantenimiento-vehiculo"
+  },
+  {
+    "doctype": "DocType",
+    "name": "Repuestos Orden",
+    "module": "Taller Automotriz",
+    "custom": true,
+    "fields": [
+      {
+        "fieldname": "orden_taller",
+        "label": "Orden de Taller",
+        "fieldtype": "Link",
+        "options": "Orden Taller",
+        "reqd": 1
+      },
+      {
+        "fieldname": "repuesto",
+        "label": "Repuesto",
+        "fieldtype": "Link",
+        "options": "Producto",
+        "reqd": 1
+      },
+      {
+        "fieldname": "descripcion",
+        "label": "Descripci\u00f3n",
+        "fieldtype": "Small Text"
+      },
+      {
+        "fieldname": "cantidad",
+        "label": "Cantidad",
+        "fieldtype": "Float",
+        "reqd": 1
+      },
+      {
+        "fieldname": "precio_unitario",
+        "label": "Precio Unitario",
+        "fieldtype": "Currency",
+        "reqd": 1
+      },
+      {
+        "fieldname": "total",
+        "label": "Total",
+        "fieldtype": "Currency"
+      }
+    ],
+    "permissions": [
+      {
+        "role": "System Manager",
+        "read": 1,
+        "write": 1,
+        "create": 1,
+        "delete": 1
+      }
+    ],
+    "route": "repuestos-orden"
+  },
+  {
+    "doctype": "DocType",
+    "name": "Servicios Recomendados",
+    "module": "Taller Automotriz",
+    "custom": true,
+    "fields": [
+      {
+        "fieldname": "orden_taller",
+        "label": "Orden de Taller",
+        "fieldtype": "Link",
+        "options": "Orden Taller",
+        "reqd": 1
+      },
+      {
+        "fieldname": "servicio",
+        "label": "Servicio",
+        "fieldtype": "Link",
+        "options": "Tipo Servicio Taller",
+        "reqd": 1
+      },
+      {
+        "fieldname": "descripcion",
+        "label": "Descripci\u00f3n",
+        "fieldtype": "Small Text"
+      },
+      {
+        "fieldname": "prioridad",
+        "label": "Prioridad",
+        "fieldtype": "Select",
+        "options": "Alta\nMedia\nBaja",
+        "default": "Media"
+      }
+    ],
+    "permissions": [
+      {
+        "role": "System Manager",
+        "read": 1,
+        "write": 1,
+        "create": 1,
+        "delete": 1
+      }
+    ],
+    "route": "servicios-recomendados"
+  },
+  {
+    "doctype": "DocType",
+    "name": "Vehiculo",
+    "module": "Taller Automotriz",
+    "custom": true,
+    "fields": [
+      {
+        "fieldname": "nombre",
+        "label": "Nombre",
+        "fieldtype": "Data"
+      },
+      {
+        "fieldname": "marca",
+        "label": "Marca",
+        "fieldtype": "Link",
+        "options": "Marca Vehiculo",
+        "reqd": 1
+      },
+      {
+        "fieldname": "modelo",
+        "label": "Modelo",
+        "fieldtype": "Link",
+        "options": "Modelo Vehiculo",
+        "reqd": 1
+      },
+      {
+        "fieldname": "ano",
+        "label": "A\u00f1o",
+        "fieldtype": "Int"
+      },
+      {
+        "fieldname": "color",
+        "label": "Color",
+        "fieldtype": "Data"
+      },
+      {
+        "fieldname": "placa",
+        "label": "Placa",
+        "fieldtype": "Data",
+        "unique": 1
+      },
+      {
+        "fieldname": "cliente",
+        "label": "Cliente",
+        "fieldtype": "Link",
+        "options": "Customer",
+        "reqd": 1
+      },
+      {
+        "fieldname": "tipo_vehiculo",
+        "label": "Tipo de Veh\u00edculo",
+        "fieldtype": "Select",
+        "options": "Autom\u00f3vil\nCamioneta\nCami\u00f3n\nMotocicleta\nBus"
+      },
+      {
+        "fieldname": "numero_chasis",
+        "label": "N\u00famero de Chasis",
+        "fieldtype": "Data"
+      },
+      {
+        "fieldname": "numero_motor",
+        "label": "N\u00famero de Motor",
+        "fieldtype": "Data"
+      },
+      {
+        "fieldname": "kilometraje",
+        "label": "Kilometraje",
+        "fieldtype": "Int"
+      },
+      {
+        "fieldname": "fecha_compra",
+        "label": "Fecha de Compra",
+        "fieldtype": "Date"
+      },
+      {
+        "fieldname": "seguro_vigente",
+        "label": "Seguro Vigente",
+        "fieldtype": "Check"
+      },
+      {
+        "fieldname": "revision_tecnica_vigente",
+        "label": "Revisi\u00f3n T\u00e9cnica Vigente",
+        "fieldtype": "Check"
+      }
+    ],
+    "permissions": [
+      {
+        "role": "System Manager",
+        "read": 1,
+        "write": 1,
+        "create": 1,
+        "delete": 1
+      }
+    ],
+    "route": "vehiculo"
+  },
+  {
+    "doctype": "DocType",
+    "name": "Vehiculos Asociados",
+    "module": "Taller Automotriz",
+    "custom": true,
+    "istable": 1,
+    "fields": [
+      {
+        "fieldname": "vehiculo",
+        "label": "Vehiculo",
+        "fieldtype": "Link",
+        "options": "Vehiculo",
+        "reqd": 1
+      },
+      {
+        "fieldname": "descripcion",
+        "label": "Descripcion",
+        "fieldtype": "Small Text"
+      }
+    ],
+    "permissions": [
+      {
+        "role": "System Manager",
+        "read": 1,
+        "write": 1,
+        "create": 1,
+        "delete": 1
+      }
+    ],
+    "route": "vehiculos-asociados"
+  }
+]

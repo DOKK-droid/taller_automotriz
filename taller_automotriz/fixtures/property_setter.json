@@ -2,25 +2,31 @@
 	{
 		"doctype": "Property Setter",
 		"doc_type": "Orden Taller",
+		"name":"Orden-Taller-monto_total-permlevel",
 		"field_name": "monto_total",
 		"property": "permlevel",
 		"value": "1",
-		"property_type": "Int"
+		"property_type": "Int",
+		"doctype_or_field": "DocField"
 	},
 	{
 		"doctype": "Property Setter",
 		"doc_type": "Orden Taller",
+		"name":"Orden-Taller-saldo_pendiente-permlevel",
 		"field_name": "saldo_pendiente",
 		"property": "permlevel",
 		"value": "1",
-		"property_type": "Int"
+		"property_type": "Int",
+		"doctype_or_field": "DocField"
 	},
 	{
 		"doctype": "Property Setter",
 		"doc_type": "Orden Taller",
+		"name":"Orden-Taller-factura_asociada-permlevel",
 		"field_name": "factura_asociada",
 		"property": "permlevel",
 		"value": "1",
-		"property_type": "Int"
+		"property_type": "Int",
+		"doctype_or_field": "DocField"
 	}
 ]

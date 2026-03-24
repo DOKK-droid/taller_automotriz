@@ -1,0 +1,21 @@
+{
+  "doctype": "DocType",
+  "name": "Vehiculos Asociados",
+  "module": "Taller Automotriz",
+  "custom": true,
+  "istable": 1,
+  "fields": [
+    {
+      "fieldname": "vehiculo",
+      "label": "Vehiculo",
+      "fieldtype": "Link",
+      "options": "Vehiculo",
+      "reqd": 1
+    },
+    {
+      "fieldname": "descripcion",
+      "label": "Descripcion",
+      "fieldtype": "Small Text"
+    }
+  ]
+}

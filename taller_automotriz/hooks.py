@@ -15,6 +15,7 @@ fixtures = [
     "Custom Field",
     "Property Setter",
     "Workspace",
+    {"dt": "DocType", "filters": [["module", "=", "Taller Automotriz"]]},
 ]
 
 app_include_css = "/assets/taller_automotriz/css/taller.css"
